@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  height: 60vh;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+}
+
+.nav-links a.active {
+  color: #f0a500;
+}
+
+.btn-talk {
+  background: #111;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.hero-content {
+  text-align: left;
+  padding: 0 80px 60px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+/* Project Sections */
+.projects-section {
+  padding: 80px;
+}
+
+.project {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  flex-wrap: wrap;
+}
+
+.project:nth-child(even) .image {
+  order: -1;
+}
+
+.project .text {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.project .text h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.project .text p {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.project .text ul {
+  list-style: disc inside;
+  line-height: 1.8;
+  color: #444;
+}
+
+.project .image {
+  flex: 1;
+}
+
+.project .image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: white;
+  padding: 50px 80px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-content div {
+  width: 30%;
+  min-width: 250px;
+}
+
+.footer-content h3 {
+  margin-bottom: 10px;
+  color: #f0a500;
+}
+.footer-social {
+  text-align: left;
+  margin-top: 10px;
+}
+
+.footer-social h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  text-decoration: none;
+  color: #f6f0f0;
+  font-size: 20px;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #0077b5; /* Light blue hover effect */
+}
